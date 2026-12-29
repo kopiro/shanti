@@ -331,7 +331,7 @@ a {
 
 .philosophy-section::before {
   z-index: -2;
-  background: url("./concept.png") 68% center / cover no-repeat;
+  background: url("./concept-1672.webp") 68% center / cover no-repeat;
 }
 
 .philosophy-section::after {
@@ -846,6 +846,10 @@ address p {
 
 @media (max-width: 1200px) {
   .philosophy-section::before {
+    background-image: image-set(
+      url("./concept-1280.webp") 1x,
+      url("./concept-1672.webp") 2x
+    );
     background-position: 64% center;
   }
 }
